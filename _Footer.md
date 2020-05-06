@@ -1,7 +1,7 @@
 I am organizing a workshop of Gmail Certification.
 So anybody can register using this link.
 
-https://forms.gle/BpRqnqQ52GUDVgi96
+https://forms.gle/hSdJ9zRBrWPNe96D8
 
 In this workshop you can learn all about Gmail. This is the three day workshop where i will give you all the details about Gmail like what is Gmail? Why we use Gmail? What we can do in Gmail? etc.
 
